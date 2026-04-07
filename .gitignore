@@ -1,0 +1,6 @@
+# Dependencies and local config (do not commit secrets)
+node_modules
+.env
+
+# macOS
+.DS_Store
